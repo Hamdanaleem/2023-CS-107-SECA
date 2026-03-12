@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Mode Professional Palette -->
+    <color name="primaryColor">#2196F3</color> <!-- Bright Blue -->
+    <color name="primaryVariant">#1976D2</color> <!-- Darker Blue -->
+    <color name="secondaryColor">#FF4081</color> <!-- Accent Pink -->
+    <color name="backgroundColor">#F4F7FA</color> <!-- Soft Off-white/Blueish -->
+    <color name="surfaceColor">#FFFFFF</color> <!-- Pure White -->
+
+    <color name="textColorPrimary">#1A1C1E</color> <!-- Almost Black -->
+    <color name="textColorSecondary">#6C757D</color> <!-- Muted Grey -->
+    <color name="dividerColor">#E0E0E0</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

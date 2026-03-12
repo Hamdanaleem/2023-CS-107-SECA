@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Smart Event Manager</string>
+    <string-array name="event_types">
+        <item>Seminar</item>
+        <item>Workshop</item>
+        <item>Conference</item>
+        <item>Webinar</item>
+        <item>Cultural Event</item>
+    </string-array>
+    <string name="welcome_title">Welcome to Smart Event Manager</string>
+    <string name="welcome_desc">Easily register and manage your attendance for various events like seminars, workshops, and more.</string>
+    <string name="register_now">Register for Event</string>
+    <string name="registration_title">Event Registration</string>
+    <string name="form_subtitle">Join us by filling your details</string>
+    <string name="full_name_hint">Full Name</string>
+    <string name="phone_hint">Phone Number</string>
+    <string name="email_hint">Email Address</string>
+    <string name="event_type_label">Select Event Type</string>
+    <string name="gender_label">Gender</string>
+    <string name="terms_label">I accept all Terms &amp; Conditions</string>
+    <string name="submit_button">SUBMIT REGISTRATION</string>
+    <string name="success_title">Registration Successful!</string>
+    <string name="success_desc">Thank you for registering with Smart Event Manager.</string>
+    <string name="summary_title">Your Summary</string>
+    <string name="back_home">GO BACK HOME</string>
+</resources>
